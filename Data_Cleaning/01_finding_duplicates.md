@@ -214,15 +214,4 @@ Always normalize with `LOWER(TRIM(...))` before comparing, so results do not dep
 4. How do you find values shared by different customers?
 5. How does `GROUP BY` treat NULLs?
 
-## 13. Practice completed
-
-| Question | Topic | Status |
-|---|---|---|
-| Q1 | Duplicate `cust_id` | Done |
-| Q2 | Duplicate `order_id` | Done |
-| Q3 | Repeated phones | Done |
-| Q5 | Phones shared by different customers (`HAVING COUNT(DISTINCT ...)`) | Reviewed |
-| Q6 | Case-insensitive email duplicates | Done |
-| Q9, Q10 | COUNT variations and duplicate row formula | Reviewed |
-
 **Next:** Concept 2, Removing exact duplicates with `DISTINCT`.
